@@ -4,7 +4,7 @@
 <div align="center">
 
 <!-- 타이핑 문구 -->
-<img src="https://readme-typing-svg.demolab.com?font=Noto+Sans+KR&weight=500&size=20&duration=2800&pause=900&color=2C5364&center=true&vCenter=true&width=620&lines=Java+%C2%B7+Spring+Boot+%EB%B0%B1%EC%97%94%EB%93%9C+%EA%B0%9C%EB%B0%9C%EC%9E%90%EB%A5%BC+%EC%A4%80%EB%B9%84%ED%95%98%EA%B3%A0+%EC%9E%88%EC%8A%B5%EB%8B%88%EB%8B%A4;%ED%9A%8C%EC%9B%90%C2%B7%EB%A1%9C%EA%B7%B8%EC%9D%B8+%EB%B3%B4%EC%95%88+%EA%B8%B0%EB%8A%A5%EC%9D%84+%EC%A3%BC%EB%A1%9C+%EB%A7%8C%EB%93%A4%EC%97%88%EC%8A%B5%EB%8B%88%EB%8B%A4;%ED%8C%80%EC%9B%90%EB%93%A4%EC%9D%98+%EA%B8%B0%EB%8A%A5%EC%9D%84+%ED%95%98%EB%82%98%EB%A1%9C+%EC%97%B0%EA%B2%B0%ED%95%98%EB%8A%94+%EC%9D%BC%EC%9D%84+%EC%A2%8B%EC%95%84%ED%95%A9%EB%8B%88%EB%8B%A4" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=Noto+Sans+KR&weight=500&size=20&duration=2800&pause=900&color=2C5364&center=true&vCenter=true&width=620&lines=Java+%C2%B7+Spring+Boot+%EB%B0%B1%EC%97%94%EB%93%9C+%EA%B0%9C%EB%B0%9C%EC%9E%90%EB%A5%BC+%EC%A4%80%EB%B9%84%ED%95%98%EA%B3%A0+%EC%9E%88%EC%8A%B5%EB%8B%88%EB%8B%A4;%EB%B9%84%EC%A0%84%EA%B3%B5%EC%97%90%EC%84%9C+%EC%8B%9C%EC%9E%91%ED%95%B4+%EB%B0%B1%EC%97%94%EB%93%9C%EB%A5%BC+%EA%B3%B5%EB%B6%80%ED%95%98%EA%B3%A0+%EC%9E%88%EC%8A%B5%EB%8B%88%EB%8B%A4;%EC%96%B4%EC%A0%9C%EB%B3%B4%EB%8B%A4+%ED%95%98%EB%82%98+%EB%8D%94+%EC%95%84%EB%8A%94+%EA%B0%9C%EB%B0%9C%EC%9E%90%EA%B0%80+%EB%90%98%EB%A0%A4%EA%B3%A0+%ED%95%A9%EB%8B%88%EB%8B%A4" alt="Typing SVG" />
 
 </div>
 
