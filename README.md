@@ -1,10 +1,10 @@
 <!-- 상단 배너 -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2F5D50,100:7FB77E&height=200&section=header&text=Nam%20SangWoo&fontSize=48&fontColor=ffffff&fontAlignY=38&desc=Backend%20Developer%20%7C%20Java%20%C2%B7%20Spring%20Boot&descAlignY=58&descSize=18" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0F2027,50:203A43,100:2C5364&height=160&section=header&text=Nam%20SangWoo&fontSize=44&fontColor=ffffff&fontAlignY=42&desc=Backend%20Developer%20%C2%B7%20Java%20%C2%B7%20Spring%20Boot&descSize=17&descAlignY=66&animation=fadeIn" width="100%"/>
 
 <div align="center">
 
 <!-- 타이핑 문구 -->
-<img src="https://readme-typing-svg.demolab.com?font=Noto+Sans+KR&weight=600&size=22&duration=3000&pause=1000&color=2F5D50&center=true&vCenter=true&width=600&lines=%EC%95%88%EB%85%95%ED%95%98%EC%84%B8%EC%9A%94%2C+%EB%82%A8%EC%83%81%EC%9A%B0%EC%9E%85%EB%8B%88%EB%8B%A4;%EC%A0%84%EC%B2%B4%EA%B0%80+%EB%AC%B8%EC%A0%9C%EC%97%86%EC%9D%B4+%EB%8F%8C%EC%95%84%EA%B0%80%EB%8A%94+%EA%B2%83%EC%9D%84+%EB%A8%BC%EC%A0%80+%EB%B4%85%EB%8B%88%EB%8B%A4" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=Noto+Sans+KR&weight=500&size=20&duration=2800&pause=900&color=2C5364&center=true&vCenter=true&width=620&lines=Java+%C2%B7+Spring+Boot+%EB%B0%B1%EC%97%94%EB%93%9C+%EA%B0%9C%EB%B0%9C%EC%9E%90%EB%A5%BC+%EC%A4%80%EB%B9%84%ED%95%98%EA%B3%A0+%EC%9E%88%EC%8A%B5%EB%8B%88%EB%8B%A4;%ED%9A%8C%EC%9B%90%C2%B7%EB%A1%9C%EA%B7%B8%EC%9D%B8+%EB%B3%B4%EC%95%88+%EA%B8%B0%EB%8A%A5%EC%9D%84+%EC%A3%BC%EB%A1%9C+%EB%A7%8C%EB%93%A4%EC%97%88%EC%8A%B5%EB%8B%88%EB%8B%A4;%ED%8C%80%EC%9B%90%EB%93%A4%EC%9D%98+%EA%B8%B0%EB%8A%A5%EC%9D%84+%ED%95%98%EB%82%98%EB%A1%9C+%EC%97%B0%EA%B2%B0%ED%95%98%EB%8A%94+%EC%9D%BC%EC%9D%84+%EC%A2%8B%EC%95%84%ED%95%A9%EB%8B%88%EB%8B%A4" alt="Typing SVG" />
 
 </div>
 
@@ -20,38 +20,24 @@
 
 ## 🛠 Tech Stack
 
-<div align="center">
-
-**Backend**
-<br>
-<img src="https://img.shields.io/badge/Java-007396?style=for-the-badge&logo=openjdk&logoColor=white"/>
-<img src="https://img.shields.io/badge/Spring%20Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white"/>
-<img src="https://img.shields.io/badge/MyBatis-B22222?style=for-the-badge&logoColor=white"/>
-<img src="https://img.shields.io/badge/JPA-59666C?style=for-the-badge&logo=hibernate&logoColor=white"/>
-<img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white"/>
-<img src="https://img.shields.io/badge/Express-000000?style=for-the-badge&logo=express&logoColor=white"/>
-
-**Frontend**
-<br>
-<img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white"/>
-<img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white"/>
-<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black"/>
-<img src="https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black"/>
-
-**Database**
-<br>
-<img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white"/>
-<img src="https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white"/>
-
-**Tools**
-<br>
-<img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white"/>
-<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
-<img src="https://img.shields.io/badge/IntelliJ%20IDEA-000000?style=for-the-badge&logo=intellijidea&logoColor=white"/>
-<img src="https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white"/>
-<img src="https://img.shields.io/badge/Railway-0B0D0E?style=for-the-badge&logo=railway&logoColor=white"/>
-
-</div>
+<table>
+  <tr>
+    <td align="center" width="110"><b>Backend</b></td>
+    <td><img src="https://skillicons.dev/icons?i=java,spring,nodejs,express" /><br><sub>Java · Spring Boot · MyBatis · JPA · Node.js · Express</sub></td>
+  </tr>
+  <tr>
+    <td align="center"><b>Frontend</b></td>
+    <td><img src="https://skillicons.dev/icons?i=html,css,js,react" /><br><sub>HTML · CSS · JavaScript · React</sub></td>
+  </tr>
+  <tr>
+    <td align="center"><b>Database</b></td>
+    <td><img src="https://skillicons.dev/icons?i=mysql,sqlite" /><br><sub>MySQL · SQLite</sub></td>
+  </tr>
+  <tr>
+    <td align="center"><b>Tools</b></td>
+    <td><img src="https://skillicons.dev/icons?i=git,github,idea,vscode" /><br><sub>Git · GitHub · IntelliJ IDEA · VS Code · Railway</sub></td>
+  </tr>
+</table>
 
 <br>
 
@@ -80,7 +66,7 @@
 
 ## 📫 Contact
 
-<a href="mailto:wldn1284@naver.com"><img src="https://img.shields.io/badge/Email-wldn1284%40naver.com-03C75A?style=for-the-badge&logo=naver&logoColor=white"/></a>
+<a href="mailto:wldn1284@naver.com"><img src="https://img.shields.io/badge/Email-wldn1284%40naver.com-2C5364?style=flat-square&logo=naver&logoColor=white"/></a>
 
 <!-- 하단 배너 -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:7FB77E,100:2F5D50&height=120&section=footer" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0F2027,50:203A43,100:2C5364&height=6&section=footer" width="100%"/>
