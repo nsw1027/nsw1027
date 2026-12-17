@@ -95,18 +95,6 @@
 
 <br>
 
-## 📊 GitHub Activity
-
-<div align="center">
-
-<img src="https://streak-stats.demolab.com?user=nsw1027&theme=tokyonight&hide_border=true&background=0F1630&ring=5C7CFA&fire=8FA8F5&currStreakLabel=8FA8F5" width="70%"/>
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=nsw1027&bg_color=0F1630&color=C9D4FF&line=5C7CFA&point=FFFFFF&area=true&area_color=3B5BDB&hide_border=true&custom_title=nsw1027%20Contribution%20Graph" width="100%"/>
-
-</div>
-
-<br>
-
 ## 📂 Projects
 
 <table>
