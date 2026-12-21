@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 84" width="1200" height="84">
+<defs>
+  <linearGradient id="bg" x1="0" x2="1"><stop offset="0" stop-color="#0f1630"/><stop offset="0.55" stop-color="#16214a"/><stop offset="1" stop-color="#0f1630"/></linearGradient>
+  <linearGradient id="ln" x1="0" x2="1"><stop offset="0" stop-color="#5ec8ff" stop-opacity="0"/><stop offset="0.5" stop-color="#7fd8ff"/><stop offset="1" stop-color="#5ec8ff" stop-opacity="0"/></linearGradient>
+  <linearGradient id="shine" x1="0" x2="1"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset="0.5" stop-color="#bfe9ff" stop-opacity="0.35"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+  <clipPath id="c"><rect width="1200" height="84" rx="14"/></clipPath>
+</defs>
+<g clip-path="url(#c)">
+  <rect width="1200" height="84" fill="url(#bg)"/>
+  <rect x="-300" y="0" width="260" height="84" fill="url(#shine)" transform="skewX(-20)">
+    <animate attributeName="x" values="-300;1500" dur="5s" repeatCount="indefinite"/></rect>
+  <rect x="0" y="80" width="1200" height="4" fill="url(#ln)"/>
+</g>
+<rect x="0.5" y="0.5" width="1199" height="83" rx="14" fill="none" stroke="#3b5bdb" stroke-opacity="0.45"/>
+<text x="36" y="53" font-family="Consolas, 'Courier New', monospace" font-size="20" fill="#7fd8ff" opacity="0.9">06</text>
+<rect x="72" y="28" width="2" height="30" fill="#7fd8ff" opacity="0.6"/>
+<text x="92" y="54" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="27" font-weight="700" letter-spacing="5" fill="#f4ebdc">JOURNEY</text>
+<circle cx="1150" cy="42" r="4" fill="#7fd8ff"><animate attributeName="opacity" values="0.2;1;0.2" dur="2.4s" repeatCount="indefinite"/></circle>
+<circle cx="1128" cy="42" r="3" fill="#5c7cfa"><animate attributeName="opacity" values="1;0.2;1" dur="2.4s" repeatCount="indefinite"/></circle>
+</svg>
