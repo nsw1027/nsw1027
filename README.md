@@ -62,6 +62,12 @@
 
 <br>
 
+## 📊 GitHub Activity
+
+<img src="https://raw.githubusercontent.com/nsw1027/nsw1027/main/profile-3d-contrib/profile-night-view.svg" width="100%"/>
+
+<br>
+
 ## 🧭 Journey
 
 <div align="center">
