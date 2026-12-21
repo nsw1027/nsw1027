@@ -86,6 +86,22 @@
 
 <br>
 
+## 🐍 Daily Commit Log
+
+<div align="center">
+<img src="https://raw.githubusercontent.com/nsw1027/nsw1027/output/snake-navy.svg" width="100%" alt="GitHub contribution snake"/>
+</div>
+
+## 🧊 Building Every Day
+
+<div align="center">
+<img src="https://raw.githubusercontent.com/nsw1027/nsw1027/main/profile-3d-contrib/profile-night-view.svg" width="100%" alt="GitHub 3D contributions"/>
+
+<sub>실제 GitHub 커밋 기록으로 매일 자동 업데이트됩니다.</sub>
+</div>
+
+<br>
+
 ## 🛠 Tech Stack
 
 <div align="center">
