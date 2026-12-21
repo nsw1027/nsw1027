@@ -1,0 +1,29 @@
+name: generate snake
+
+on:
+  schedule:
+    - cron: "0 0 * * *"    # 매일 한국 시간 아침 9시에 자동 실행
+  workflow_dispatch:        # Actions 탭에서 직접 실행할 수 있게 함
+
+permissions:
+  contents: write
+
+jobs:
+  generate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      # 내 커밋 기록을 읽어서 뱀 그림을 만듦 (하늘색 뱀 + 남색 칸)
+      - uses: Platane/snk/svg-only@v3
+        with:
+          github_user_name: ${{ github.repository_owner }}
+          outputs: |
+            dist/snake-navy.svg?color_snake=#7fd8ff&color_dots=#161b2e,#1e2a5a,#2f4a9e,#3b5bdb,#7fd8ff
+
+      # 만든 그림을 output이라는 별도 가지(branch)에 저장
+      - uses: crazy-max/ghaction-github-pages@v3
+        with:
+          target_branch: output
+          build_dir: dist
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
